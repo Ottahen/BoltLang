@@ -1,0 +1,4 @@
+03-01 21:33:42.608 31466  5579 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=1270640, DequeueBufferDuration=1414375, forgiveAmount=1270640, totalDuration=5455126
+03-01 21:36:01.706  3108  3734 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=1835993, DequeueBufferDuration=2706406, forgiveAmount=1835993, totalDuration=6521504
+03-02 03:03:05.018  2731 26934 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=2706464, DequeueBufferDuration=6917083, forgiveAmount=2706464, totalDuration=6691082
+03-02 06:21:56.029 18897 19206 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=3136032, DequeueBufferDuration=2337291, forgiveAmount=2337291, totalDuration=2706418
